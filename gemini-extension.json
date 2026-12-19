@@ -1,0 +1,11 @@
+{
+  "name": "decision-records",
+  "version": "0.3.0",
+  "description": "Decision records (ADRs by default): tools to search them and plan the next one, and a skill that asks you to ratify a record before it is written.",
+  "mcpServers": {
+    "decision-records": {
+      "command": "node",
+      "args": ["${extensionPath}/server/mcp.mjs"]
+    }
+  }
+}

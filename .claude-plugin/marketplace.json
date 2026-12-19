@@ -1,0 +1,14 @@
+{
+  "name": "decision-records",
+  "description": "Decision records you ratify before they are written.",
+  "owner": {
+    "name": "Shawn Simister"
+  },
+  "plugins": [
+    {
+      "name": "decision-records",
+      "source": "./",
+      "description": "Decision records you ratify before they are written, with a /records pane to search and read them."
+    }
+  ]
+}

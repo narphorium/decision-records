@@ -1,0 +1,15 @@
+{
+  "name": "decision-records",
+  "version": "0.3.0",
+  "description": "Decision records (ADRs by default) that you ratify before they are written, a /records pane to search and read them, and tools for Claude to find and plan them.",
+  "author": { "name": "Shawn Simister" },
+  "license": "MIT",
+  "keywords": ["adr", "architecture-decision-records", "decisions", "mod"],
+  "types": "./types/index.d.ts",
+  "mcpServers": {
+    "decision-records": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/mcp.mjs", "--host=claude"]
+    }
+  }
+}

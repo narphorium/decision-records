@@ -1,0 +1,12 @@
+{
+  "name": "decision-records",
+  "interface": { "displayName": "Decision Records" },
+  "plugins": [
+    {
+      "name": "decision-records",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

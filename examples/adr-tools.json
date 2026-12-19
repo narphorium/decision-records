@@ -1,0 +1,13 @@
+// adr-tools' layout: doc/adr/0001-record-architecture-decisions.md, with the
+// status in a "## Status" section rather than frontmatter. No template, so
+// sections are not checked.
+{
+  "kinds": [
+    {
+      "id": "adr",
+      "dir": "doc/adr",
+      "filename": "{number:4}-{slug}.md",
+      "template": null
+    }
+  ]
+}

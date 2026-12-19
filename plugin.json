@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "decision-records",
+  "version": "0.3.0",
+  "description": "Decision records (ADRs by default): tools to search them and plan the next one, and a skill that asks you to ratify a record before it is written.",
+  "author": { "name": "Shawn Simister" },
+  "license": "MIT",
+  "keywords": ["adr", "architecture-decision-records", "decisions"],
+  "extensions": {
+    "com.openai": {
+      "hooks": {},
+      "interface": {
+        "displayName": "Decision Records",
+        "shortDescription": "Search decision records and write new ones you ratify first.",
+        "developerName": "Shawn Simister",
+        "category": "Productivity",
+        "capabilities": ["Read"]
+      }
+    }
+  }
+}

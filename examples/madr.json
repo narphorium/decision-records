@@ -1,0 +1,17 @@
+// MADR's layout: docs/decisions/0001-use-markdown-adrs.md. Copy
+// templates/madr.md along with this file, to .claude/templates/madr.md. It
+// has MADR's three required sections, so those are the ones checked.
+// Statuses are lowercase, as MADR writes them.
+{
+  "kinds": [
+    {
+      "id": "adr",
+      "dir": "docs/decisions",
+      "filename": "{number:4}-{slug}.md",
+      "template": "templates/madr.md",
+      "statuses": ["proposed", "accepted", "rejected", "deprecated", "superseded"],
+      "acceptStatus": "accepted",
+      "proposeStatus": "proposed"
+    }
+  ]
+}

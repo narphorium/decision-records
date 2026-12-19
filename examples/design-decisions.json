@@ -1,0 +1,16 @@
+// ADRs for how the project is built, and design decisions for where it is
+// heading and what it deliberately leaves open. Both use templates that ship
+// with the plugin, so this file is all there is to copy.
+{
+  "kinds": [
+    { "id": "adr" },
+    {
+      "id": "dd",
+      "label": "DD",
+      "name": "Design Decision",
+      "description": "A direction the project is taking: what it is for, what it is choosing to explore, and which questions it deliberately leaves open so that nobody settles them by accident. It should survive a rewrite in another stack. How something is built is an ADR.",
+      "dir": "docs/design-decisions",
+      "template": "builtin:design-decision"
+    }
+  ]
+}

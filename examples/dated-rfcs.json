@@ -1,0 +1,20 @@
+// A second kind with a date-based scheme and its own statuses. Records
+// without numbers are named by title, so the numbering check does not apply.
+// Copy templates/rfc.md along with this file, to .claude/templates/rfc.md.
+{
+  "kinds": [
+    { "id": "adr" },
+    {
+      "id": "rfc",
+      "label": "RFC",
+      "name": "Request for Comments",
+      "description": "A proposal that needs discussion before anyone decides.",
+      "dir": "docs/rfcs",
+      "filename": "{date}-{slug}.md",
+      "template": "templates/rfc.md",
+      "statuses": ["Draft", "Open", "Accepted", "Withdrawn"],
+      "acceptStatus": "Accepted",
+      "proposeStatus": "Open"
+    }
+  ]
+}
