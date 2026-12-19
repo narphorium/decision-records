@@ -55,6 +55,20 @@ To change that, write `<project>/.claude/decision-records.json` (or `~/.claude/d
 
 [Configuration](docs/configuration.md) covers every field, naming schemes, templates, and turning recall off. [`examples/`](examples) has ready-made configs for MADR, adr-tools, design decisions, and dated RFCs.
 
+## What it does on your machine
+
+In Claude Code the mod in `hooks/` does the following, and nothing else:
+
+- **Reads files.** The config file (`.claude/decision-records.json` in the project, then in your home folder), the records in the folders it names, and their templates. To find your home folder it reads one environment variable, `HOME`. It reads no credentials, tokens, or keys.
+- **Reads the conversation.** Recall reads Claude's last reply, so a short follow-up can be matched against what it follows.
+- **Sends one model call, and nothing else.** When a prompt shares words with your records, recall asks the model set under `recall.model` (Haiku by default), through Claude Code's own connection, which records bear on it. The call carries your prompt (its first 4,000 characters), the end of Claude's last reply (1,500 characters), and for up to 15 records the reference, title, status, and the first 200 characters of Context. The mod makes no network requests of its own, and `recall.mode: "off"` stops the call.
+- **Runs one program.** "Open file" in the `/records` pane runs `open` (macOS) or `xdg-open` (elsewhere) with one argument, the record's path, so the file opens in its default app. It runs nothing else, and only when you press that button.
+- **Changes one tool's input.** When Claude's `Write` tool creates a new record and you answer Accept or Propose, the mod sets the record's `status:` to the status your answer chose before the file is written. It changes nothing else in that write, and no other tool's input.
+- **Hooks your prompts and two tools.** On `prompt.submit` it adds the recalled records as context beside your prompt, and leaves the prompt's text as you wrote it. On `Write` it is the gate. On `AskUserQuestion` it reads the answer to a ratify question, to use for the write that follows, and changes nothing.
+- **Adds a command.** `/records`, which opens the pane.
+
+The MCP server (`server/mcp.mjs`, run with Node) reads the same config file, records, and templates, and answers the `search` and `new` tools. It writes no files and makes no network requests.
+
 ## Documentation
 
 - [Configuration](docs/configuration.md): kinds, recall, naming schemes, templates, examples
