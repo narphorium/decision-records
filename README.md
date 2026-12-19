@@ -47,9 +47,9 @@ To change that, write `<project>/.claude/decision-records.json` (or `~/.claude/d
   "kinds": [
     {
       "id": "adr", // a kind with id "adr" starts from the built-in ADR kind
-      "dir": "docs/decisions", // so this is all it takes to move the folder
-    },
-  ],
+      "dir": "docs/decisions" // so this is all it takes to move the folder
+    }
+  ]
 }
 ```
 

@@ -17,9 +17,9 @@ The file is JSON and may contain `//` comments. It lists the kinds of record the
   "kinds": [
     {
       "id": "adr",                       // a kind with id "adr" starts from the built-in ADR kind
-      "dir": "docs/decisions",           // so this is all it takes to move the folder
-    },
-  ],
+      "dir": "docs/decisions"            // so this is all it takes to move the folder
+    }
+  ]
 }
 ```
 
