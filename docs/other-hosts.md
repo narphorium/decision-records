@@ -15,7 +15,7 @@ The MCP server needs Node 22.18 or later on your `PATH`. It has no other depende
 ## Codex
 
 ```bash
-codex plugin marketplace add /path/to/decision-records    # or owner/repo
+codex plugin marketplace add narphorium/decision-records
 codex plugin add decision-records@decision-records
 ```
 
@@ -24,10 +24,10 @@ Codex starts the server inside the plugin's folder and does not tell it which pr
 ## Gemini CLI
 
 ```bash
-gemini extensions install /path/to/decision-records       # or the repository's URL
+gemini extensions install https://github.com/narphorium/decision-records
 ```
 
-While working on the plugin, `gemini extensions link /path/to/decision-records` loads it from the folder instead of a copy.
+Gemini CLI asks you to confirm before it installs. While working on the plugin, `gemini extensions link /path/to/decision-records` loads it from a local clone instead of a copy.
 
 ## Configuration
 

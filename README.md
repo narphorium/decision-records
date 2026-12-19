@@ -24,11 +24,11 @@ In Codex and Gemini CLI the skill still asks you before it writes a record, but 
 ## Install
 
 ```bash
-claude plugin marketplace add /path/to/decision-records    # or the repository's URL
+claude plugin marketplace add narphorium/decision-records
 claude plugin install decision-records@decision-records
 ```
 
-Or load it for one session while trying it out:
+Or load a local clone for one session while trying it out:
 
 ```bash
 claude --plugin-dir /path/to/decision-records
